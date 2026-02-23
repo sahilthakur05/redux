@@ -1,0 +1,29 @@
+.saved-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+  padding: 0 1rem;
+}
+
+.saved-page h1 {
+  font-size: 2.4rem;
+  background: linear-gradient(135deg, #646cff, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.5rem;
+}
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.no-saved {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1rem;
+  margin-top: 2rem;
+}

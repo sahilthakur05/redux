@@ -1,0 +1,52 @@
+.search-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+  padding: 0 1rem;
+}
+
+.search-page h1 {
+  font-size: 2.4rem;
+  background: linear-gradient(135deg, #646cff, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.5rem;
+}
+
+.saved-link {
+  color: #a855f7;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(168, 85, 247, 0.3);
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+.saved-link:hover {
+  background: rgba(168, 85, 247, 0.15);
+  border-color: #a855f7;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.no-results {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
+.search-hint {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.95rem;
+  margin-top: 2rem;
+}

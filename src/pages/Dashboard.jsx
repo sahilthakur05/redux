@@ -3,6 +3,7 @@ import './Dashboard.css'
 
 const projects = [
   { title: 'Redux Counter', description: 'A counter app built with Redux Toolkit', path: '/counter' },
+  { title: 'Search App', description: 'Search and save items with mock data and Redux state management', path: '/search' },
 ]
 
 function Dashboard() {
